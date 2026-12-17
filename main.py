@@ -16,6 +16,7 @@ Never boil - boiling turns coffee bitter.
 the level halves.
 3. Strain into a heatproof bowl to reuse once later that day; discard
 after 24 hours.
+Tip: crack beans fresh each time; pre-ground alone goes flat fast.
 Scent: roasted coffee first, then soft vanilla and caramel sugar,
 cinnamon quiet underneath - a good cafe doorway. Room scent only,
 never on skin; never leave the pan unattended.
